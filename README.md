@@ -10,5 +10,3 @@ References:
 1.	Snow, C. D.; Zagrovic, B.; Pande, V. S. The Trp Cage:  Folding Kinetics and Unfolded State Topology via Molecular Dynamics Simulations. Journal of the American Chemical Society 2002, 124 (49), 14548–14549. https://doi.org/10.1021/ja028604l
 2.	Samiotakis, A.; Cheung, M. S. Folding Dynamics of Trp-Cage in the Presence of Chemical Interference and Macromolecular Crowding. I. The Journal of Chemical Physics 2011, 135 (17), 175101. https://doi.org/10.1063/1.3656691.
 3.	Zheng, L.-E.; Shrishti Barethiya; Nordquist, E.; Chen, J. Machine Learning Generation of Dynamic Protein Conformational Ensembles. Molecules/Molecules online/Molecules annual 2023, 28 (10), 4047–4047. https://doi.org/10.3390/molecules28104047.
-
-<img width="468" height="596" alt="image" src="https://github.com/user-attachments/assets/2a7c86a4-42dc-4bdf-9ded-e6f4d008b291" />
